@@ -201,7 +201,7 @@ const PROJECTS: Project[] = [
   {
     id: "movivate-mobile",
     name: "Movivate Mobile",
-    previewImage: "/projects/movivate-android-poster.webp",
+    previewImage: "/projects/movivate-ios-poster.webp",
     category: "Home Workouts · iOS & Android",
     filterTags: ["React Native", "TypeScript"],
     stack: ["React Native", "Expo", "TypeScript"],

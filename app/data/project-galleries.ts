@@ -349,14 +349,7 @@ export const projectGalleries = {
             "Compare programs before choosing a session."
         ],
         "width": 1206,
-        "height": 2622,
-        "companion": {
-            "file": "movivate-android-01-explore.webp",
-            "imageAlt": "Movivate on Android: Explore screen with Free and Pro program filters and equipment categories",
-            "width": 1080,
-            "height": 2400
-        },
-        "imageNote": "iPhone on the left; Android on the right."
+        "height": 2622
     },
     {
         "label": "Weekly Plan",
@@ -368,14 +361,7 @@ export const projectGalleries = {
             "Choose the activity for each day and review your progress."
         ],
         "width": 1206,
-        "height": 2622,
-        "companion": {
-            "file": "movivate-android-02-weekly-plan.webp",
-            "imageAlt": "Movivate on Android: weekly plan showing workout days, walking, sport, rest and a step target",
-            "width": 1080,
-            "height": 2400
-        },
-        "imageNote": "iPhone on the left; Android on the right."
+        "height": 2622
     },
     {
         "label": "Exercise Library",
@@ -387,14 +373,7 @@ export const projectGalleries = {
             "Browse individual exercises with illustrated previews."
         ],
         "width": 1206,
-        "height": 2622,
-        "companion": {
-            "file": "movivate-android-03-exercise-library.webp",
-            "imageAlt": "Movivate on Android: exercise library showing a search field, equipment filter and exercise list",
-            "width": 1080,
-            "height": 2400
-        },
-        "imageNote": "iPhone on the left; Android on the right."
+        "height": 2622
     },
     {
         "label": "Guided Workout",
@@ -406,14 +385,7 @@ export const projectGalleries = {
             "Pause, move back or skip from the workout player."
         ],
         "width": 1206,
-        "height": 2622,
-        "companion": {
-            "file": "movivate-android-04-workout-player.webp",
-            "imageAlt": "Movivate on Android: guided Hip Hinge workout with exercise demonstration, countdown and playback controls",
-            "width": 1080,
-            "height": 2400
-        },
-        "imageNote": "iPhone on the left; Android on the right."
+        "height": 2622
     },
     {
         "label": "Nutrition",
@@ -425,34 +397,20 @@ export const projectGalleries = {
             "Review meals by date and add foods to the daily log."
         ],
         "width": 1206,
-        "height": 2622,
-        "companion": {
-            "file": "movivate-android-05-nutrition.webp",
-            "imageAlt": "Movivate on Android: nutrition screen with daily totals and logged breakfast and lunch",
-            "width": 1080,
-            "height": 2400
-        },
-        "imageNote": "iPhone on the left; Android on the right."
+        "height": 2622
     },
     {
         "label": "Activity",
         "file": "movivate-ios-06-activity.webp",
         "title": "Review movement alongside nutrition",
-        "desc": "See steps, distance and active energy alongside nutrition totals. The iPhone screen shows Apple Health; Android shows Health Connect.",
+        "desc": "See steps, distance and active energy alongside nutrition totals, with Apple Health integration on iPhone.",
         "imageAlt": "Movivate on iPhone: activity screen with steps, distance, active calories and nutrition totals",
         "bullets": [
-            "iPhone: Apple Health integration.",
-            "Android: Health Connect integration."
+            "Review movement and nutrition in the same daily view.",
+            "Apple Health integration on iPhone."
         ],
         "width": 1206,
-        "height": 2622,
-        "companion": {
-            "file": "movivate-android-06-activity.webp",
-            "imageAlt": "Movivate on Android: activity screen with steps, distance, active calories and nutrition totals",
-            "width": 1080,
-            "height": 2400
-        },
-        "imageNote": "iPhone on the left; Android on the right."
+        "height": 2622
     },
     {
         "label": "iPhone Overview",
@@ -465,42 +423,6 @@ export const projectGalleries = {
         ],
         "width": 1290,
         "height": 2796
-    },
-    {
-        "label": "Android Overview",
-        "file": "movivate-android-poster.webp",
-        "title": "Plan it. Eat well. Move more.",
-        "desc": "The latest Android promotional banner shows weekly planning, activity tracking and the guided workout player.",
-        "imageAlt": "Movivate Android promotional poster: Plan it. Eat well. Move more.",
-        "bullets": [
-            "Latest Movivate Android promotional artwork."
-        ],
-        "width": 1024,
-        "height": 500
-    },
-    {
-        "label": "Android Features",
-        "file": "movivate-android-feature-poster.webp",
-        "title": "Train. Eat. Track.",
-        "desc": "The Android feature poster brings workouts, nutrition and activity together.",
-        "imageAlt": "Movivate Android promotional poster: Train. Eat. Track.",
-        "bullets": [
-            "Latest Movivate Android promotional artwork."
-        ],
-        "width": 1024,
-        "height": 500
-    },
-    {
-        "label": "Android Activity Poster",
-        "file": "movivate-android-stats-poster.webp",
-        "title": "Your plan and progress at a glance",
-        "desc": "The Android activity poster highlights planning, movement and nutrition across the app.",
-        "imageAlt": "Movivate Android promotional poster: Your plan and progress at a glance",
-        "bullets": [
-            "Latest Movivate Android promotional artwork."
-        ],
-        "width": 1024,
-        "height": 500
     }
 ],
 
