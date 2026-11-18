@@ -340,101 +340,168 @@ export const projectGalleries = {
   ],
   "movivate-mobile": [
     {
-      label: "Weekly Plan",
-      file: "movivate-mobile-weekly-plan.webp",
-      title: "Build a week around how you move",
-      desc: "The weekly planner brings workouts, walks, sport and recovery into one schedule. This example has three Movivate workouts, two walks, Saturday tennis and Sunday rest.",
-      imageAlt: "Movivate Weekly Plan with three workout days, two walking days, Saturday tennis and Sunday rest",
-      bullets: ["Choose the days and duration for each activity", "Preview active days, rest days and total minutes before saving"],
-      width: 750,
-      height: 1631,
+        "label": "iPhone Overview",
+        "file": "movivate-ios-poster.webp",
+        "title": "Your week, your way",
+        "desc": "The latest Movivate iPhone poster brings the weekly plan, guided player and activity overview together.",
+        "imageAlt": "Movivate iPhone poster showing three phones with weekly planning, guided workouts and activity tracking",
+        "bullets": [
+            "Plan your week, follow guided workouts and track what you eat."
+        ],
+        "width": 1290,
+        "height": 2796
     },
     {
-      label: "Guided Workout",
-      file: "movivate-mobile-guided-workout.webp",
-      title: "Follow the exercise animation and countdown",
-      desc: "The guided workout player loops a 3D demonstration while the timer counts down. This example shows Hip Hinge during the cool-down, with the current set and time left.",
-      imageAlt: "Movivate guided workout player showing the Hip Hinge animation frame, a 10-second countdown and playback controls",
-      bullets: ["Pause, go back or skip from the player.", "Follow the set and rest timers without leaving the workout."],
-      width: 850,
-      height: 1848,
+        "label": "Explore",
+        "file": "movivate-ios-01-explore.webp",
+        "title": "Find your next workout",
+        "desc": "Browse workout programs and explore sessions by equipment.",
+        "imageAlt": "Movivate on iPhone: Explore screen with Free and Pro program filters and equipment categories",
+        "bullets": [
+            "Compare programs before choosing a session."
+        ],
+        "width": 1206,
+        "height": 2622,
+        "companion": {
+            "file": "movivate-android-01-explore.webp",
+            "imageAlt": "Movivate on Android: Explore screen with Free and Pro program filters and equipment categories",
+            "width": 1080,
+            "height": 2400
+        },
+        "imageNote": "iPhone on the left; Android on the right."
     },
     {
-      label: "Free & Pro Workouts",
-      file: "movivate-mobile-free-workouts.webp",
-      title: "Browse Free and Pro workouts in Explore",
-      desc: "Switch between Free programs like 7-Day Low-Impact Start and Pro programs like 30-Day Bodyweight Full Body. Compare session length, difficulty and equipment before choosing.",
-      imageAlt: "Movivate Explore with Free selected and the 7-Day Low-Impact Start program visible",
-      width: 780,
-      height: 1602,
-      companion: {
-        file: "movivate-mobile-pro-workouts.webp",
-        imageAlt: "Movivate Explore with Pro selected and a 30-Day Bodyweight Full Body program card",
-        width: 780,
-        height: 1602,
-      },
-      bullets: ["Free programs work without an account. A Pro subscription unlocks Pro sessions.", "Filter either library by equipment."],
+        "label": "Weekly Plan",
+        "file": "movivate-ios-02-weekly-plan.webp",
+        "title": "Plan workouts, walks, sport and recovery",
+        "desc": "A weekly plan keeps different activities together, with a daily step target and a clear view of the week.",
+        "imageAlt": "Movivate on iPhone: weekly plan showing workout days, walking, sport, rest and a step target",
+        "bullets": [
+            "Choose the activity for each day and review your progress."
+        ],
+        "width": 1206,
+        "height": 2622,
+        "companion": {
+            "file": "movivate-android-02-weekly-plan.webp",
+            "imageAlt": "Movivate on Android: weekly plan showing workout days, walking, sport, rest and a step target",
+            "width": 1080,
+            "height": 2400
+        },
+        "imageNote": "iPhone on the left; Android on the right."
     },
     {
-      label: "Add from Library",
-      file: "movivate-mobile-workout-picker.webp",
-      title: "Choose a program and add a session to your plan",
-      desc: "On a workout day in the Pro weekly planner, tap Choose a workout. Browse My Programs, Free or Pro, then tap Use beside the session you want to add to that day.",
-      imageAlt: "Movivate Choose a workout screen with My Programs, Free and Pro tabs and a list of Free programs",
-      width: 390,
-      height: 844,
-      companion: {
-        file: "movivate-mobile-choose-session.webp",
-        imageAlt: "Movivate Choose a session screen for 7-Day Low-Impact Start with three Use buttons",
-        width: 780,
-        height: 950,
-      },
-      bullets: ["Check the exercise count and estimated duration before choosing a session.", "Link your own saved workout to carry future edits through to the planned day."],
+        "label": "Exercise Library",
+        "file": "movivate-ios-03-exercise-library.webp",
+        "title": "Find the movements for your routine",
+        "desc": "Search the exercise library and filter by equipment when choosing movements for a custom routine.",
+        "imageAlt": "Movivate on iPhone: exercise library showing a search field, equipment filter and exercise list",
+        "bullets": [
+            "Browse individual exercises with illustrated previews."
+        ],
+        "width": 1206,
+        "height": 2622,
+        "companion": {
+            "file": "movivate-android-03-exercise-library.webp",
+            "imageAlt": "Movivate on Android: exercise library showing a search field, equipment filter and exercise list",
+            "width": 1080,
+            "height": 2400
+        },
+        "imageNote": "iPhone on the left; Android on the right."
     },
     {
-      label: "Create a Program",
-      file: "movivate-mobile-program-exercises.webp",
-      title: "Build a custom program from scratch",
-      desc: "Name your program, choose a cover and tap Add exercise. The builder shows each movement’s sets, reps or duration, and rest. Tap the pencil to change those settings.",
-      imageAlt: "Movivate mobile exercise list with Add exercise, sets, reps, timed intervals, rest and edit buttons",
-      bullets: ["Hold an exercise handle and drag to reorder.", "Build one workout or organise it into a multi-day schedule."],
-      width: 780,
-      height: 738,
-      imageNote: "Mobile app preview with a sample routine.",
+        "label": "Guided Workout",
+        "file": "movivate-ios-04-workout-player.webp",
+        "title": "Follow the movement and countdown",
+        "desc": "The guided player combines an animated exercise demonstration with the timer, set information and playback controls.",
+        "imageAlt": "Movivate on iPhone: guided Hip Hinge workout with exercise demonstration, countdown and playback controls",
+        "bullets": [
+            "Pause, move back or skip from the workout player."
+        ],
+        "width": 1206,
+        "height": 2622,
+        "companion": {
+            "file": "movivate-android-04-workout-player.webp",
+            "imageAlt": "Movivate on Android: guided Hip Hinge workout with exercise demonstration, countdown and playback controls",
+            "width": 1080,
+            "height": 2400
+        },
+        "imageNote": "iPhone on the left; Android on the right."
     },
     {
-      label: "Add Exercises",
-      file: "movivate-mobile-add-exercise.webp",
-      title: "Add an exercise to your custom program",
-      desc: "Select an individual movement from the exercise library and open Add to program. Choose an existing routine or create a new one, then set the reps or time, number of sets and rest.",
-      imageAlt: "Movivate Add to program screen for Kneeling Push Up with Full Body Foundations selected and the Add button visible",
-      bullets: ["Tap Add to save the movement to the selected routine. Custom programs are part of Pro."],
-      width: 780,
-      height: 1688,
+        "label": "Nutrition",
+        "file": "movivate-ios-05-nutrition.webp",
+        "title": "Keep meals and daily totals together",
+        "desc": "Log meals and review estimated calories and protein alongside the daily food diary.",
+        "imageAlt": "Movivate on iPhone: nutrition screen with daily totals and logged breakfast and lunch",
+        "bullets": [
+            "Review meals by date and add foods to the daily log."
+        ],
+        "width": 1206,
+        "height": 2622,
+        "companion": {
+            "file": "movivate-android-05-nutrition.webp",
+            "imageAlt": "Movivate on Android: nutrition screen with daily totals and logged breakfast and lunch",
+            "width": 1080,
+            "height": 2400
+        },
+        "imageNote": "iPhone on the left; Android on the right."
     },
     {
-      label: "Nutrition",
-      file: "movivate-mobile-nutrition-log.webp",
-      title: "Log meals and see the daily totals",
-      desc: "Log breakfast, lunch, dinner or snacks and see estimated calories, protein, carbohydrates and fat for the day. Pro adds weekly meal planning, and signed-in members can view the synced log on mobile and web.",
-      imageAlt: "Movivate Nutrition screen with a date selector, calorie and macro summary, and meal sections",
-      bullets: ["Record foods and portions in the daily log", "Distinguish planned meals from meals already eaten"],
-      width: 750,
-      height: 1631,
+        "label": "Activity",
+        "file": "movivate-ios-06-activity.webp",
+        "title": "Review movement alongside nutrition",
+        "desc": "See steps, distance and active energy alongside nutrition totals. The iPhone screen shows Apple Health; Android shows Health Connect.",
+        "imageAlt": "Movivate on iPhone: activity screen with steps, distance, active calories and nutrition totals",
+        "bullets": [
+            "iPhone: Apple Health integration.",
+            "Android: Health Connect integration."
+        ],
+        "width": 1206,
+        "height": 2622,
+        "companion": {
+            "file": "movivate-android-06-activity.webp",
+            "imageAlt": "Movivate on Android: activity screen with steps, distance, active calories and nutrition totals",
+            "width": 1080,
+            "height": 2400
+        },
+        "imageNote": "iPhone on the left; Android on the right."
     },
     {
-      label: "Activity & Nutrition",
-      file: "movivate-mobile-activity-week.webp",
-      title: "Review movement and nutrition in one view",
-      desc: "Activity shows workout minutes, steps and active energy alongside logged calories and protein. Day is free. Pro adds Week and Month views with charts you can tap to explore individual days.",
-      imageAlt: "Movivate Activity screen with Day, Week and Month tabs, the Week view selected, and workout and nutrition totals",
-      bullets: [
-        "On supported iPhone builds, Apple Health can match walks and supported sports recorded by iPhone or Apple Watch to a day in your weekly plan.",
-        "The Apple Watch workout companion is in testing.",
-      ],
-      width: 780,
-      height: 2394,
-      imageNote: "Week view with sample activity and nutrition data.",
+        "label": "Android Overview",
+        "file": "movivate-android-poster.webp",
+        "title": "Plan it. Eat well. Move more.",
+        "desc": "The latest Android promotional banner shows weekly planning, activity tracking and the guided workout player.",
+        "imageAlt": "Movivate Android promotional poster: Plan it. Eat well. Move more.",
+        "bullets": [
+            "Latest Movivate Android promotional artwork."
+        ],
+        "width": 1024,
+        "height": 500
     },
-  ],
+    {
+        "label": "Android Features",
+        "file": "movivate-android-feature-poster.webp",
+        "title": "Train. Eat. Track.",
+        "desc": "The Android feature poster brings workouts, nutrition and activity together.",
+        "imageAlt": "Movivate Android promotional poster: Train. Eat. Track.",
+        "bullets": [
+            "Latest Movivate Android promotional artwork."
+        ],
+        "width": 1024,
+        "height": 500
+    },
+    {
+        "label": "Android Activity Poster",
+        "file": "movivate-android-stats-poster.webp",
+        "title": "Your plan and progress at a glance",
+        "desc": "The Android activity poster highlights planning, movement and nutrition across the app.",
+        "imageAlt": "Movivate Android promotional poster: Your plan and progress at a glance",
+        "bullets": [
+            "Latest Movivate Android promotional artwork."
+        ],
+        "width": 1024,
+        "height": 500
+    }
+],
+
 } satisfies Record<string, ShowcaseSlide[]>;

@@ -50,6 +50,7 @@ type Project = {
   live: boolean;
   gradient: string;
   accentColor: string;
+  previewImage?: string;
   images: string[]; // real screenshot paths
   placeholderSlides?: number; // how many placeholder screens to show
   slides?: ProjectSlide[]; // per-slide content (matches images array)
@@ -200,6 +201,7 @@ const PROJECTS: Project[] = [
   {
     id: "movivate-mobile",
     name: "Movivate Mobile",
+    previewImage: "/projects/movivate-android-poster.webp",
     category: "Home Workouts · iOS & Android",
     filterTags: ["React Native", "TypeScript"],
     stack: ["React Native", "Expo", "TypeScript"],
@@ -971,7 +973,7 @@ export default function Portfolio() {
                   {project.images[0] ? (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img
-                      src={project.images[0]}
+                      src={project.previewImage ?? project.images[0]}
                       alt={`${project.name} preview`}
                       style={{
                         width: "100%",
@@ -1029,7 +1031,7 @@ export default function Portfolio() {
                       {project.images[0] ? (
                         // eslint-disable-next-line @next/next/no-img-element
                         <img
-                          src={project.images[0]}
+                          src={project.previewImage ?? project.images[0]}
                           alt={`${project.name} preview`}
                           style={{
                             width: "100%",
