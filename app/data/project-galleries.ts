@@ -340,18 +340,6 @@ export const projectGalleries = {
   ],
   "movivate-mobile": [
     {
-        "label": "iPhone Overview",
-        "file": "movivate-ios-poster.webp",
-        "title": "Your week, your way",
-        "desc": "The latest Movivate iPhone poster brings the weekly plan, guided player and activity overview together.",
-        "imageAlt": "Movivate iPhone poster showing three phones with weekly planning, guided workouts and activity tracking",
-        "bullets": [
-            "Plan your week, follow guided workouts and track what you eat."
-        ],
-        "width": 1290,
-        "height": 2796
-    },
-    {
         "label": "Explore",
         "file": "movivate-ios-01-explore.webp",
         "title": "Find your next workout",
@@ -465,6 +453,18 @@ export const projectGalleries = {
             "height": 2400
         },
         "imageNote": "iPhone on the left; Android on the right."
+    },
+    {
+        "label": "iPhone Overview",
+        "file": "movivate-ios-poster.webp",
+        "title": "Your week, your way",
+        "desc": "The latest Movivate iPhone poster brings the weekly plan, guided player and activity overview together.",
+        "imageAlt": "Movivate iPhone poster showing three phones with weekly planning, guided workouts and activity tracking",
+        "bullets": [
+            "Plan your week, follow guided workouts and track what you eat."
+        ],
+        "width": 1290,
+        "height": 2796
     },
     {
         "label": "Android Overview",
