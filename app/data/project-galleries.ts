@@ -87,6 +87,7 @@ export const projectGalleries = {
         "Store photos, certificates, documents and reports alongside the job and its completed forms.",
         "GPS check-in records attendance and distance to the site, with labour and materials linked to the same record.",
         "Completed forms can be downloaded as a branded PDF.",
+        "Use the responsive web workspace or the connected iOS and Android app.",
       ],
       width: 1679,
       height: 813,
@@ -291,6 +292,20 @@ export const projectGalleries = {
       width: 780,
       height: 1300,
       imageNote: "Mobile interface preview with sample data.",
+    },
+    {
+      label: "Light & Dark Mode",
+      file: "flowody-mobile-light-dark.webp",
+      title: "Comfortable to use early, late and on site",
+      desc: "The app follows the phone's light or dark setting. The home screen keeps the shift status, team bulletin board and upcoming tasks together in both themes.",
+      imageAlt: "Flowody mobile home screen side by side in light and dark mode, showing the on-shift status, bulletin board notes and task list",
+      bullets: [
+        "Light and dark themes on iOS and Android.",
+        "Pinned bulletin notes and tasks with due dates and assignees.",
+      ],
+      width: 1562,
+      height: 1600,
+      imageNote: "iPhone screens with sample data.",
     },
   ],
   "movivate": [
