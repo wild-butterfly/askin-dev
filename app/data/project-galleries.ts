@@ -82,15 +82,15 @@ export const projectGalleries = {
       file: "flowody-form-builder.webp",
       title: "Keep signed paperwork and site evidence with the job",
       desc: "Build reusable job sheets, handover forms or safety checklists in the web workspace by adding your own fields, options and signature boxes. The crew completes them on site, or the customer signs through a secure link.",
-      imageAlt: "Flowody web form builder editing a site safety checklist with hazard options, a notes field, a worker signature box and a field palette",
+      imageAlt: "Flowody form template builder editing a site safety checklist, with yes/no questions, hazard options and the Add Sections field palette",
       bullets: [
         "Store photos, certificates, documents and reports alongside the job and its completed forms.",
         "GPS check-in records attendance and distance to the site, with labour and materials linked to the same record.",
         "Completed forms can be downloaded as a branded PDF.",
         "Use the responsive web workspace or the connected iOS and Android app.",
       ],
-      width: 1679,
-      height: 813,
+      width: 1512,
+      height: 753,
       imageNote: "Flowody web form builder with sample data.",
     },
     {
