@@ -222,7 +222,7 @@ const PROJECTS: Project[] = [
     filterTags: ["Next.js", "TypeScript"],
     stack: ["Next.js", "TypeScript", "Node.js", "Express", "PostgreSQL"],
     desc: "The website for my software studio, bringing services, product case studies and project enquiries together in a responsive, accessible site.",
-    highlights: ["Service pages and product case studies", "Responsive layouts with real product screenshots", "Validated proposal enquiry form and Node.js API", "Static frontend deployed on Cloudflare"],
+    highlights: ["Service pages and product case studies for Flowody, Movivate and Clevermode", "Responsive layouts with framed product screenshots and galleries", "Validated proposal enquiry form and Node.js API", "Consent-based Google Analytics with a privacy policy to match", "Static Next.js export deployed on Cloudflare Workers"],
     href: "https://flowodysoftware.com",
     live: true,
     gradient: "linear-gradient(135deg, #0b2a20, #0a5a45)",
