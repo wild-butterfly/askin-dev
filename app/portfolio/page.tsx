@@ -71,6 +71,7 @@ const PROJECTS: Project[] = [
   {
     id: "flowody",
     name: "Flowody",
+    previewImage: "/projects/flowody-overview-poster.webp",
     category: "Job Management · Web Platform",
     filterTags: ["React", "TypeScript"],
     stack: ["React", "TypeScript", "Node.js", "PostgreSQL", "Express"],
@@ -170,6 +171,7 @@ const PROJECTS: Project[] = [
 
   {
     id: "flowody-mobile",
+    previewImage: "/projects/flowody-mobile-overview-poster.webp",
     name: "Flowody Mobile",
     category: "Field Team App · iOS & Android",
     filterTags: ["React Native", "TypeScript"],
@@ -201,12 +203,12 @@ const PROJECTS: Project[] = [
   {
     id: "movivate-mobile",
     name: "Movivate Mobile",
-    previewImage: "/projects/movivate-ios-poster.webp",
+    previewImage: "/projects/movivate-mobile-feature-graphic.webp",
     category: "Home Workouts · iOS & Android",
     filterTags: ["React Native", "TypeScript"],
     stack: ["React Native", "Expo", "TypeScript"],
-    desc: "A training and nutrition app for iOS and Android. Plan the week, follow guided workouts with animated exercises and timers, and review activity and nutrition by day, week or month.",
-    highlights: ["Weekly plans for workouts, walks, sport and rest", "Custom program creator with exercise selection, reps and timers", "Add a Free or Pro library workout to a planned day", "Nutrition logging and Pro meal planning"],
+    desc: "A training and nutrition app for iOS and Android where you build your own workout programs and weekly plan, instead of following a fixed template, and track calories and meals alongside them.",
+    highlights: ["Custom program builder: your exercises, sets, reps and rest", "Personal weekly program for workouts, walks, sport and rest", "Daily and weekly calorie and protein tracking", "Nutrition logging and Pro meal planning", "Guided workouts with animated exercises and timers"],
     href: "https://movivate.com/download",
     live: true,
     gradient: "linear-gradient(135deg, #102c3b, #17506e)",

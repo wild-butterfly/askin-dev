@@ -340,25 +340,89 @@ export const projectGalleries = {
   ],
   "movivate-mobile": [
     {
-        "label": "Explore",
-        "file": "movivate-ios-01-explore.webp",
-        "title": "Find your next workout",
-        "desc": "Browse workout programs and explore sessions by equipment.",
-        "imageAlt": "Movivate on iPhone: Explore screen with Free and Pro program filters and equipment categories",
+        "label": "Custom Programs",
+        "file": "movivate-ios-custom-program.webp",
+        "title": "Build your own workout program",
+        "desc": "Choose the exercises, sets, reps and rest for each program instead of following someone else's template. Movivate estimates the duration and calories as you build it.",
+        "imageAlt": "Movivate on iPhone: custom program builder with icon and photo choice, exercise list with sets, reps and rest, and estimated duration and calories",
         "bullets": [
-            "Compare programs before choosing a session."
+            "Reorder exercises by dragging the handle.",
+            "Programs and photos sync to your Movivate account."
         ],
         "width": 1206,
         "height": 2622
     },
     {
-        "label": "Weekly Plan",
-        "file": "movivate-ios-02-weekly-plan.webp",
-        "title": "Plan workouts, walks, sport and recovery",
-        "desc": "A weekly plan keeps different activities together, with a daily step target and a clear view of the week.",
-        "imageAlt": "Movivate on iPhone: weekly plan showing workout days, walking, sport, rest and a step target",
+        "label": "Weekly Program",
+        "file": "movivate-ios-weekly-plan-v2.webp",
+        "title": "Make the whole week yours",
+        "desc": "Tap any day to set a workout, walk, sport or rest. The weekly program shows active days, planned workouts and progress at a glance.",
+        "imageAlt": "Movivate on iPhone: custom weekly plan with day picker, a walking day synced from Apple Health and a step target",
         "bullets": [
-            "Choose the activity for each day and review your progress."
+            "Daily step targets with steps from Apple Health on iPhone.",
+            "Changes save automatically."
+        ],
+        "width": 1206,
+        "height": 2622
+    },
+    {
+        "label": "Calories",
+        "file": "movivate-ios-calories-week.webp",
+        "title": "See your calories across the week",
+        "desc": "Weekly averages for calories and protein against your goals, with a day-by-day chart of the food you logged.",
+        "imageAlt": "Movivate on iPhone: weekly nutrition view with average calories and protein, goals and a daily calorie chart",
+        "bullets": [
+            "Switch between day and week views.",
+            "Review calories, protein, carbs and fat."
+        ],
+        "width": 1206,
+        "height": 2622
+    },
+    {
+        "label": "Nutrition Plan",
+        "file": "movivate-ios-nutrition-v2.webp",
+        "title": "Plan meals and track what you eat",
+        "desc": "Log meals by day, mark planned meals as eaten and keep calories, protein, carbs and fat together in one daily view.",
+        "imageAlt": "Movivate on iPhone: daily nutrition screen with calories and protein totals and logged breakfast and lunch",
+        "bullets": [
+            "Pro meal planning for the whole week.",
+            "Add foods to any meal from the daily log."
+        ],
+        "width": 1206,
+        "height": 2622
+    },
+    {
+        "label": "Guided Workout",
+        "file": "movivate-ios-workout-player-v2.webp",
+        "title": "Follow the movement and countdown",
+        "desc": "The guided player combines an animated exercise demonstration with the timer, set information and playback controls.",
+        "imageAlt": "Movivate on iPhone: guided workout player with exercise demonstration, countdown and playback controls",
+        "bullets": [
+            "Pause, move back or skip from the workout player."
+        ],
+        "width": 1206,
+        "height": 2622
+    },
+    {
+        "label": "Activity",
+        "file": "movivate-ios-activity-v2.webp",
+        "title": "Review movement alongside nutrition",
+        "desc": "See steps, distance and active energy alongside nutrition totals, with Apple Health integration on iPhone.",
+        "imageAlt": "Movivate on iPhone: activity screen with steps, distance, active calories and nutrition totals",
+        "bullets": [
+            "Review movement and nutrition in the same daily view."
+        ],
+        "width": 1206,
+        "height": 2622
+    },
+    {
+        "label": "Explore",
+        "file": "movivate-ios-01-explore.webp",
+        "title": "Or start from a ready-made workout",
+        "desc": "Browse Free and Pro workout programs and explore sessions by equipment.",
+        "imageAlt": "Movivate on iPhone: Explore screen with Free and Pro program filters and equipment categories",
+        "bullets": [
+            "Add a library workout to any day of your weekly program."
         ],
         "width": 1206,
         "height": 2622
@@ -367,7 +431,7 @@ export const projectGalleries = {
         "label": "Exercise Library",
         "file": "movivate-ios-03-exercise-library.webp",
         "title": "Find the movements for your routine",
-        "desc": "Search the exercise library and filter by equipment when choosing movements for a custom routine.",
+        "desc": "Search the exercise library and filter by equipment when choosing movements for a custom program.",
         "imageAlt": "Movivate on iPhone: exercise library showing a search field, equipment filter and exercise list",
         "bullets": [
             "Browse individual exercises with illustrated previews."
@@ -376,53 +440,16 @@ export const projectGalleries = {
         "height": 2622
     },
     {
-        "label": "Guided Workout",
-        "file": "movivate-ios-04-workout-player.webp",
-        "title": "Follow the movement and countdown",
-        "desc": "The guided player combines an animated exercise demonstration with the timer, set information and playback controls.",
-        "imageAlt": "Movivate on iPhone: guided Hip Hinge workout with exercise demonstration, countdown and playback controls",
+        "label": "Overview",
+        "file": "movivate-ios-overview-poster.webp",
+        "title": "Your workout plan, built by you",
+        "desc": "The Movivate App Store overview: build custom programs, plan the week and track calories.",
+        "imageAlt": "Movivate overview poster with three iPhones showing the weekly plan, custom program builder and activity",
         "bullets": [
-            "Pause, move back or skip from the workout player."
+            "Custom workout programs, weekly plans and calorie tracking."
         ],
         "width": 1206,
         "height": 2622
-    },
-    {
-        "label": "Nutrition",
-        "file": "movivate-ios-05-nutrition.webp",
-        "title": "Keep meals and daily totals together",
-        "desc": "Log meals and review estimated calories and protein alongside the daily food diary.",
-        "imageAlt": "Movivate on iPhone: nutrition screen with daily totals and logged breakfast and lunch",
-        "bullets": [
-            "Review meals by date and add foods to the daily log."
-        ],
-        "width": 1206,
-        "height": 2622
-    },
-    {
-        "label": "Activity",
-        "file": "movivate-ios-06-activity.webp",
-        "title": "Review movement alongside nutrition",
-        "desc": "See steps, distance and active energy alongside nutrition totals, with Apple Health integration on iPhone.",
-        "imageAlt": "Movivate on iPhone: activity screen with steps, distance, active calories and nutrition totals",
-        "bullets": [
-            "Review movement and nutrition in the same daily view.",
-            "Apple Health integration on iPhone."
-        ],
-        "width": 1206,
-        "height": 2622
-    },
-    {
-        "label": "iPhone Overview",
-        "file": "movivate-ios-poster.webp",
-        "title": "Your week, your way",
-        "desc": "The latest Movivate iPhone poster brings the weekly plan, guided player and activity overview together.",
-        "imageAlt": "Movivate iPhone poster showing three phones with weekly planning, guided workouts and activity tracking",
-        "bullets": [
-            "Plan your week, follow guided workouts and track what you eat."
-        ],
-        "width": 1290,
-        "height": 2796
     }
 ],
 
